@@ -159,7 +159,6 @@ const readerBottom = document.getElementById("readerBottom");
 const zoomOutBtn = document.getElementById("zoomOutBtn");
 const zoomInBtn = document.getElementById("zoomInBtn");
 
-// In-book Video elements
 const inbookVideoWrap = document.getElementById("inbookVideoWrap");
 const videoUnfoldCard = document.getElementById("videoUnfoldCard");
 const endingVideo = document.getElementById("endingVideo");
