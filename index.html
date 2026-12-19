@@ -5,6 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>The Man Looking For Death — Sana Ur Rahman</title>
 
+  <!-- SEO, WhatsApp Link Preview & Mobile App Feel -->
+  <meta name="description" content="Read or download 'The Man Looking For Death' by Sana Ur Rahman. Official digital edition with HD reader, background music, audio book mode, and special ending experience." />
+  <meta name="keywords" content="The Man Looking For Death, Sana Ur Rahman, Pashtun writer, English book, read online, download PDF" />
+  <meta name="author" content="Sana Ur Rahman" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#07080d" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Sana Ur Rahman" />
+
+  <meta property="og:type" content="book" />
+  <meta property="og:title" content="The Man Looking For Death — Sana Ur Rahman" />
+  <meta property="og:description" content="Read the official edition of The Man Looking For Death by Sana Ur Rahman online or download PDF for free." />
+  <meta property="og:image" content="cover.jpg" />
+
+  <!-- Inline Gold Book Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f7d97e' stroke-width='2'%3E%3Cpath d='M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20'/%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -14,12 +32,22 @@
 </head>
 <body>
 
-  <!-- Particles -->
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <!-- Spark Particles Behind Book Cover -->
   <div class="particles" aria-hidden="true">
-    <div class="particle" style="width:6px;height:6px;left:15%;animation-duration:11s;"></div>
-    <div class="particle" style="width:4px;height:4px;left:35%;animation-duration:14s;animation-delay:2s;"></div>
-    <div class="particle" style="width:7px;height:7px;left:58%;animation-duration:12s;animation-delay:3s;"></div>
-    <div class="particle" style="width:5px;height:5px;left:80%;animation-duration:10s;animation-delay:1s;"></div>
+    <div class="particle" style="width:5px;height:5px;left:10%;animation-duration:12s;"></div>
+    <div class="particle" style="width:4px;height:4px;left:18%;animation-duration:14s;animation-delay:2.5s;"></div>
+    <div class="particle" style="width:6px;height:6px;left:26%;animation-duration:10.5s;animation-delay:1s;"></div>
+    <div class="particle" style="width:3.5px;height:3.5px;left:34%;animation-duration:13s;animation-delay:4s;"></div>
+    <div class="particle" style="width:5.5px;height:5.5px;left:42%;animation-duration:11.5s;animation-delay:0.8s;"></div>
+    <div class="particle" style="width:4.5px;height:4.5px;left:50%;animation-duration:15s;animation-delay:3.2s;"></div>
+    <div class="particle" style="width:6.5px;height:6.5px;left:58%;animation-duration:12s;animation-delay:2s;"></div>
+    <div class="particle" style="width:4px;height:4px;left:67%;animation-duration:13.5s;animation-delay:5s;"></div>
+    <div class="particle" style="width:5px;height:5px;left:76%;animation-duration:10s;animation-delay:1.4s;"></div>
+    <div class="particle" style="width:4px;height:4px;left:84%;animation-duration:12.5s;animation-delay:3.8s;"></div>
+    <div class="particle" style="width:6px;height:6px;left:91%;animation-duration:11s;animation-delay:0.5s;"></div>
   </div>
 
   <!-- Navbar -->
@@ -27,11 +55,11 @@
     <div class="container nav">
       <div class="brand-wrap">
         <div class="brand-icon-anchor">
-          <a href="#" class="brand-icon" aria-label="Sana Ur Rahman">
+          <a href="#aboutAuthor" onclick="scrollToSection(event, 'aboutAuthor')" class="brand-icon" aria-label="Sana Ur Rahman">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
           </a>
 
-          <!-- Hanging WhatsApp Circle Icon directly under Book Icon -->
+          <!-- Smooth Vector Hanging Line + WhatsApp Circle Icon -->
           <a
             href="https://wa.me/923495310676"
             target="_blank"
@@ -40,7 +68,15 @@
             title="WhatsApp: 03495310676"
             aria-label="Chat on WhatsApp 03495310676"
           >
-            <span class="wa-hang-line"></span>
+            <svg class="wa-hang-line-svg" width="8" height="22" viewBox="0 0 8 22" shape-rendering="geometricPrecision">
+              <defs>
+                <linearGradient id="waCordGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="22">
+                  <stop offset="0%" stop-color="#f7d97e" stop-opacity="0.95"/>
+                  <stop offset="100%" stop-color="#25d366" stop-opacity="0.98"/>
+                </linearGradient>
+              </defs>
+              <rect x="3" y="0" width="2" height="22" rx="1" fill="url(#waCordGrad)"/>
+            </svg>
             <span class="wa-hang-circle">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.609-.391.813-.391.203 0 .406 0 .578.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.313.328-.141.625.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.734-.859.938-1.156.203-.297.391-.25.656-.156.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.734-.172 1.438z"/>
@@ -49,7 +85,7 @@
           </a>
         </div>
 
-        <a href="#" class="brand-name">Sana Ur Rahman</a>
+        <a href="#aboutAuthor" onclick="scrollToSection(event, 'aboutAuthor')" class="brand-name">Sana Ur Rahman</a>
       </div>
 
       <div class="nav-actions">
@@ -58,16 +94,18 @@
           Read
         </button>
         <button class="nav-pill nav-pill-ep" onclick="openDonate()">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-          Donate
+          <span class="nav-heart-wrap" id="navHeartWrap">
+            <svg class="nav-heart-icon is-white" id="navDonateHeart" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </span>
+          <span>Donate</span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero -->
   <main>
-    <section class="hero">
+    <!-- HERO SECTION -->
+    <section class="hero" id="homeTop">
       <div class="container hero-grid">
         <div class="book-stage">
           <div class="book-aura"></div>
@@ -105,7 +143,6 @@
               Read Book
             </button>
 
-            <!-- DOWNLOAD PDF BUTTON: Opens Next Page with animation -->
             <button class="btn btn-download" onclick="openDownloadPage()">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               Download PDF
@@ -116,12 +153,230 @@
               Donate
             </button>
           </div>
+
+          <!-- Continue Reading + Bookmarked Page (Auto-appears when saved) -->
+          <div class="continue-box" id="continueBox">
+            <div class="continue-info">
+              <div class="continue-label-row">
+                <span class="continue-title" id="continueTitle">Continue Reading — Page 1</span>
+                <span class="continue-pct" id="continuePct">0%</span>
+              </div>
+              <div class="continue-track">
+                <div class="continue-fill" id="continueFill"></div>
+              </div>
+            </div>
+            <div class="continue-actions">
+              <button class="continue-go-btn" onclick="resumeSavedReading()">Resume</button>
+              <button class="continue-bm-btn" id="jumpBookmarkBtn" onclick="jumpToBookmarkedPage()" style="display:none;" title="Open Bookmarked Page">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                <span id="bmPageText">P.1</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Share & Love Book Mini Actions -->
+          <div class="hero-social-strip">
+            <button class="mini-pill-btn" id="loveBookBtn" onclick="toggleLoveBook()">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              <span>Love Book (<strong id="loveCount">128</strong>)</span>
+            </button>
+
+            <button class="mini-pill-btn" onclick="shareBook()">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              <span>Share Book</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT AUTHOR SECTION (Below Donate) -->
-    <section class="about-author-section" id="aboutAuthor">
+    <!-- 1. READING EXPERIENCE HIGHLIGHTS -->
+    <section class="pro-section reveal">
+      <div class="container">
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="f-icon f-gold">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3>HD Reader & Free PDF</h3>
+            <p>Crystal clear pages, smooth swipe, zoom, and White / Sepia / Night modes.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="f-icon f-green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3>5 Ambient Tracks</h3>
+            <p>Built-in soulful background music player to feel every word deeply.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="f-icon f-pink">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </div>
+            <h3>Audio Book Mode</h3>
+            <p>Listen hands-free with selectable Male & Female voices anytime.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="f-icon f-red">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <h3>Special Finale Video</h3>
+            <p>An emotional visual ending waiting on the very last page of the book.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT THE BOOK (STORY OVERVIEW) -->
+    <section class="pro-section reveal" id="aboutBook">
+      <div class="container">
+        <div class="glass-panel about-book-panel">
+          <div class="section-head">
+            <span class="section-pill">Story Overview</span>
+            <h2 class="section-title">About The Book</h2>
+          </div>
+
+          <p class="story-blurb">
+            <strong>The Man Looking For Death</strong> is a raw, deeply emotional journey through silence, inner pain, family pressures, and the hidden battles young hearts fight alone. Written from real feelings and unspoken thoughts, this story walks beside anyone who has ever felt misunderstood or exhausted by life — slowly guiding them toward resilience, meaning, and quiet peace in the darkest nights.
+          </p>
+
+          <div class="theme-tags">
+            <span class="theme-tag">Inner Struggles</span>
+            <span class="theme-tag">Family & Reality</span>
+            <span class="theme-tag">Solitude & Freedom</span>
+            <span class="theme-tag">Hope & Peace</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INSIDE THE BOOK (INTERACTIVE CHAPTERS / PARTS) -->
+    <section class="pro-section reveal" id="insideBook">
+      <div class="container">
+        <div class="section-head center-head">
+          <span class="section-pill">Inside The Pages</span>
+          <h2 class="section-title">The Journey Within</h2>
+        </div>
+
+        <div class="chapters-grid">
+          <button class="chapter-card" onclick="openReaderAtRatio(0)">
+            <span class="ch-num">Part 01</span>
+            <h3>The Quiet Storm</h3>
+            <p>Where unspoken questions begin and silence speaks louder than words.</p>
+            <span class="ch-go">Read Part →</span>
+          </button>
+
+          <button class="chapter-card" onclick="openReaderAtRatio(0.28)">
+            <span class="ch-num">Part 02</span>
+            <h3>Shadows & Solitude</h3>
+            <p>Walking through lonely nights, memories, and heavy expectations.</p>
+            <span class="ch-go">Read Part →</span>
+          </button>
+
+          <button class="chapter-card" onclick="openReaderAtRatio(0.58)">
+            <span class="ch-num">Part 03</span>
+            <h3>Between Pain & Truth</h3>
+            <p>Confronting the deepest fears and searching for a reason to breathe.</p>
+            <span class="ch-go">Read Part →</span>
+          </button>
+
+          <button class="chapter-card" onclick="openReaderAtRatio(0.84)">
+            <span class="ch-num">Part 04</span>
+            <h3>Light Beyond Darkness</h3>
+            <p>Finding strength, inner freedom, and a peaceful tomorrow.</p>
+            <span class="ch-go">Read Part →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MEMORABLE QUOTES (COPY & SHARE ON WHATSAPP) -->
+    <section class="pro-section reveal" id="bookQuotes">
+      <div class="container">
+        <div class="section-head center-head">
+          <span class="section-pill">Words That Stay</span>
+          <h2 class="section-title">Quotes From The Story</h2>
+        </div>
+
+        <div class="quotes-grid">
+          <div class="quote-card">
+            <div class="quote-mark">“</div>
+            <p class="quote-text" id="quote1">Sometimes a person is not looking to end life — they are only looking to end the silence nobody else can hear.</p>
+            <div class="quote-actions">
+              <button class="q-btn" onclick="copyQuote('quote1')">Copy</button>
+              <button class="q-btn q-wa" onclick="shareQuoteWA('quote1')">WhatsApp</button>
+            </div>
+          </div>
+
+          <div class="quote-card">
+            <div class="quote-mark">“</div>
+            <p class="quote-text" id="quote2">Even in the longest night of winter, the heart still whispers that dawn has not forgotten your name.</p>
+            <div class="quote-actions">
+              <button class="q-btn" onclick="copyQuote('quote2')">Copy</button>
+              <button class="q-btn q-wa" onclick="shareQuoteWA('quote2')">WhatsApp</button>
+            </div>
+          </div>
+
+          <div class="quote-card">
+            <div class="quote-mark">“</div>
+            <p class="quote-text" id="quote3">Freedom begins the moment you stop hiding your wounds and start choosing your own peace.</p>
+            <div class="quote-actions">
+              <button class="q-btn" onclick="copyQuote('quote3')">Copy</button>
+              <button class="q-btn q-wa" onclick="shareQuoteWA('quote3')">WhatsApp</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. READER REVIEWS & DIRECT MESSAGE TO AUTHOR -->
+    <section class="pro-section reveal" id="readerReviews">
+      <div class="container">
+        <div class="section-head center-head">
+          <span class="section-pill">Community Voices</span>
+          <h2 class="section-title">Reader Reviews</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Every single page felt like someone finally put my silent thoughts into words. Couldn't stop reading until the ending video!"</p>
+            <span class="reviewer-name">— Hamza K., Peshawar</span>
+          </div>
+
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Simple, honest, and deeply emotional. The background music while reading made the whole experience unforgettable."</p>
+            <span class="reviewer-name">— Ayesha M., Islamabad</span>
+          </div>
+
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Respect to Sana Ur Rahman for writing with so much truth at just twenty. A must-read for today's youth."</p>
+            <span class="reviewer-name">— Bilal A., Quetta</span>
+          </div>
+        </div>
+
+        <!-- Write Review -> Direct to Author's WhatsApp -->
+        <div class="glass-panel review-form-panel">
+          <h3>Share Your Review With The Author</h3>
+          <p>Write your honest thoughts about the book — it goes straight to Sana Ur Rahman on WhatsApp.</p>
+          <div class="review-inputs">
+            <input type="text" id="reviewName" placeholder="Your Name" maxlength="40" />
+            <textarea id="reviewMsg" rows="3" placeholder="Write your review or message here..." maxlength="350"></textarea>
+            <button class="btn-send-wa" onclick="sendReviewToWhatsApp()">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2z"/></svg>
+              Send Review on WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ABOUT AUTHOR SECTION -->
+    <section class="about-author-section reveal" id="aboutAuthor">
       <div class="container">
         <div class="author-card">
           <div class="author-photo-wrap">
@@ -142,15 +397,64 @@
             <p class="author-section-bio">
               Sana Ur Rahman is a twenty-year-old Pashtun youth writer, thinker, and seeker of freedom and peace. Writing from his own deep experiences, he shares stories about inner struggles, family life, and finding hope in difficult times. He writes for anyone who has ever felt lost, lonely, or searching for peace.
             </p>
+
+            <div class="author-note-box">
+              <strong>Author's Note:</strong> "If you are going through a quiet storm today, please keep turning the pages of your life. Peace always waits on the other side."
+            </div>
+
+            <div class="author-links-row">
+              <a href="https://wa.me/923495310676" target="_blank" rel="noopener noreferrer" class="author-social-btn wa">
+                WhatsApp Author
+              </a>
+              <button class="author-social-btn ep" onclick="openDonate()">
+                Support Author
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. UPCOMING WORK / COMING SOON TEASER -->
+    <section class="pro-section reveal" id="comingSoon">
+      <div class="container">
+        <div class="coming-soon-card">
+          <div class="mystery-cover">
+            <span>?</span>
+          </div>
+          <div class="coming-info">
+            <span class="section-pill">Upcoming Project</span>
+            <h3>Next Book By Sana Ur Rahman</h3>
+            <p>A new story of courage, truth, and human resilience is currently being written. Stay connected on WhatsApp for early release updates.</p>
+            <a href="https://wa.me/923495310676?text=Assalam%20o%20Alaikum!%20Please%20update%20me%20about%20your%20upcoming%20book." target="_blank" rel="noopener noreferrer" class="coming-wa-btn">
+              Get Release Updates →
+            </a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container">
-      © <span id="year"></span> <strong>The Man Looking For Death</strong> — Sana Ur Rahman
+  <!-- PROFESSIONAL FOOTER -->
+  <footer class="pro-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3 class="serif">The Man Looking For Death</h3>
+        <p>Official Digital Edition by <strong>Sana Ur Rahman</strong></p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#homeTop" onclick="scrollToSection(event, 'homeTop')">Home</a>
+        <a href="#aboutBook" onclick="scrollToSection(event, 'aboutBook')">About Book</a>
+        <a href="#bookQuotes" onclick="scrollToSection(event, 'bookQuotes')">Quotes</a>
+        <a href="#readerReviews" onclick="scrollToSection(event, 'readerReviews')">Reviews</a>
+        <a href="#aboutAuthor" onclick="scrollToSection(event, 'aboutAuthor')">Author</a>
+        <a href="javascript:void(0)" onclick="openDonate()">Donate</a>
+      </div>
+
+      <div class="footer-copy">
+        © <span id="year"></span> <strong>Sana Ur Rahman</strong> — All Rights Reserved
+      </div>
     </div>
   </footer>
 
@@ -173,7 +477,6 @@
         <h2 class="dl-page-heading">Download Your Copy</h2>
         <p class="dl-page-sub">By Sana Ur Rahman</p>
 
-        <!-- Upar Bada Green Animated Download Button (Download + Auto Donation Pop) -->
         <a
           href="book.pdf"
           download="The-Man-Looking-For-Death.pdf"
@@ -184,7 +487,6 @@
           <span>Download PDF Now</span>
         </a>
 
-        <!-- Neche Light Pink Donation Button (Left to Right Animation) -->
         <div class="dl-pink-wrap" id="dlPinkWrap">
           <button class="dl-pink-donate-btn" onclick="openDonateFromDownload()">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
@@ -254,56 +556,48 @@
     <div class="reader-topbar">
       <div class="reader-title">The Man Looking For Death</div>
       <div class="reader-tools" id="readerTools">
+        <button class="r-btn" id="bookmarkBtn" onclick="toggleBookmarkPage()" title="Bookmark This Page">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </button>
         <button class="r-btn" id="zoomOutBtn" onclick="zoomStep(-0.4)" title="Zoom Out">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
         </button>
         <button class="r-btn" id="zoomInBtn" onclick="zoomStep(0.4)" title="Zoom In">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
         </button>
-        <button class="r-btn" id="themeBtn" onclick="cycleTheme()" title="Light / Sepia / Night Mode">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <button class="r-btn" id="themeBtn" onclick="cycleTheme()" title="White / Sepia / Night Mode">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
         </button>
-        <!-- Reader Download Icon -> Opens same Download Next Page -->
         <button class="r-btn" onclick="openDownloadPage()" title="Download PDF">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         </button>
         <button class="r-btn r-btn-close" onclick="closeReader()" title="Close">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
     </div>
 
-    <!-- Book Surrounding Stage -->
     <div class="reader-stage" id="readerStage">
-      <button class="zoom-reset-pill" id="zoomResetPill" onclick="resetZoom()">
-        Reset Zoom (<span id="zoomPercent">100%</span>)
-      </button>
-
-      <!-- Auto-hide Side Arrows (3 seconds) -->
-      <button class="stage-arrow prev" id="arrowPrev" onclick="prevPage(); showArrows();" aria-label="Previous">
+      <button class="stage-arrow prev" id="arrowPrev" onclick="event.stopPropagation(); prevPage(); showArrows();" aria-label="Previous">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
       </button>
 
-      <!-- Book Page Layer -->
       <div class="page-transform-layer" id="transformLayer">
         <canvas id="pdfCanvas"></canvas>
       </div>
 
-      <button class="stage-arrow next" id="arrowNext" onclick="nextPage(); showArrows();" aria-label="Next">
+      <button class="stage-arrow next" id="arrowNext" onclick="event.stopPropagation(); nextPage(); showArrows();" aria-label="Next">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="9 18 15 12 9 6"/></svg>
       </button>
 
-      <!-- END BUTTON ON LAST PAGE -->
-      <button class="book-end-btn" id="bookEndBtn" onclick="triggerBookEnd()">
+      <button class="book-end-btn" id="bookEndBtn" onclick="event.stopPropagation(); triggerBookEnd();">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
         End
       </button>
 
-      <!-- IN-BOOK VIDEO UNFOLD + RUNNING THANK YOU LINE -->
       <div class="inbook-video-wrap" id="inbookVideoWrap">
         <div class="video-unfold-card" id="videoUnfoldCard">
           <div class="video-book-frame" oncontextmenu="return false;">
-            <!-- ENDING VIDEO: Spck mein ending.mp4 import karein -->
             <video
               id="endingVideo"
               src="ending.mp4"
@@ -319,7 +613,6 @@
             </div>
           </div>
 
-          <!-- Slow Readable Thank You Text Line Below Video -->
           <div class="marquee-box">
             <div class="marquee-track">
               Thank you from the bottom of my heart for reading <strong>The Man Looking For Death</strong> till the very final page. Every minute you spent inside these words means more to me than I can ever express. Stories only truly come alive when a thoughtful reader like you walks beside them. May you always find strength in dark moments, peace in your heart, and bright light ahead on your journey. Thank you for being part of this story. — <strong>Sana Ur Rahman</strong>
@@ -333,7 +626,6 @@
         </div>
       </div>
 
-      <!-- Loader / Error -->
       <div class="reader-status" id="readerStatus">
         <div class="spinner" id="readerSpinner"></div>
         <p id="readerStatusText" style="color: #fff; font-weight: 600; margin-bottom: 12px;">Loading HD Book...</p>
@@ -344,22 +636,72 @@
       </div>
     </div>
 
-    <!-- Bottom Bar: Page Number + 5 Music Tracks -->
     <div class="reader-bottom" id="readerBottom">
-      <div class="page-badge" id="pageCounter">1 / 1</div>
-
-      <div class="music-bar">
-        <button class="music-main-btn" onclick="togglePlayPause()" title="Play / Pause Music">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <div class="bottom-left-group">
+        <button class="b-icon-btn" id="musicMenuBtn" onclick="toggleMusicPopover()" title="Music Tracks">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
           <span class="eq-bars" id="eqBars"><span></span><span></span><span></span></span>
         </button>
 
-        <!-- 5 Music Slots: Spck mein music1.mp3 se music5.mp3 import karein -->
-        <button class="music-pill" data-track="1" onclick="selectMusic(1)">Music 1</button>
-        <button class="music-pill" data-track="2" onclick="selectMusic(2)">Music 2</button>
-        <button class="music-pill" data-track="3" onclick="selectMusic(3)">Music 3</button>
-        <button class="music-pill" data-track="4" onclick="selectMusic(4)">Music 4</button>
-        <button class="music-pill" data-track="5" onclick="selectMusic(5)">Music 5</button>
+        <button class="b-icon-btn b-pause-btn is-off" id="musicPauseBtn" onclick="togglePlayPause()" title="Play / Pause Music">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+            <rect x="6" y="4" width="4" height="16" rx="1"/>
+            <rect x="14" y="4" width="4" height="16" rx="1"/>
+            <line class="soft-red-slash" x1="4" y1="20" x2="20" y2="4" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <div class="upward-popover music-up-list" id="musicPopover">
+          <button class="up-track-btn" data-track="1" onclick="selectMusic(1)">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            <span>1</span>
+          </button>
+          <button class="up-track-btn" data-track="2" onclick="selectMusic(2)">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            <span>2</span>
+          </button>
+          <button class="up-track-btn" data-track="3" onclick="selectMusic(3)">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            <span>3</span>
+          </button>
+          <button class="up-track-btn" data-track="4" onclick="selectMusic(4)">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            <span>4</span>
+          </button>
+          <button class="up-track-btn" data-track="5" onclick="selectMusic(5)">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            <span>5</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="page-badge" id="pageCounter">1 / 1</div>
+
+      <div class="bottom-right-group">
+        <button class="b-icon-btn b-audio-btn" id="audioReadBtn" onclick="toggleBookAudio()" title="Listen Book Audio">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+        </button>
+
+        <button class="b-icon-btn b-voice-arrow-btn" id="voiceMenuBtn" onclick="toggleVoicePopover()" title="Male / Female Voice">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="18 15 12 9 6 15"/>
+          </svg>
+        </button>
+
+        <div class="upward-popover voice-up-list" id="voicePopover">
+          <button class="up-voice-btn active" id="voiceMaleBtn" onclick="setVoiceGender('male')">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="10" cy="14" r="5"/><path d="M19 5l-5.4 5.4"/><path d="M15 5h4v4"/></svg>
+            <span>Male</span>
+          </button>
+          <button class="up-voice-btn" id="voiceFemaleBtn" onclick="setVoiceGender('female')">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="9" r="5"/><path d="M12 14v7"/><path d="M9 18h6"/></svg>
+            <span>Female</span>
+          </button>
+        </div>
       </div>
     </div>
   </div>
