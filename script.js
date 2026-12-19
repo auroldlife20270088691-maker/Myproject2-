@@ -11,6 +11,11 @@ function getStore(key, fallback = null) {
   } catch (e) { return fallback; }
 }
 
+// Prevent accidental double-tap / gesture zoom on outer webpage (keeps PDF reader zoom intact)
+document.addEventListener("gesturestart", (e) => {
+  if (!e.target.closest("#readerStage")) e.preventDefault();
+});
+
 // ==========================================
 // TOP SCROLL PROGRESS BAR & SCROLL REVEAL
 // ==========================================
@@ -40,6 +45,71 @@ function scrollToSection(e, id) {
   if (e) e.preventDefault();
   const el = document.getElementById(id);
   if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+// ==========================================
+// SEPARATE INTERNAL PAGES (Contact, About, FAQ, Privacy, Terms)
+// ==========================================
+const infoPageOverlay = document.getElementById("infoPageOverlay");
+const infoPageTopTitle = document.getElementById("infoPageTopTitle");
+const infoPageBody = document.getElementById("infoPageBody");
+
+const pageTitles = {
+  contact: "Contact Us",
+  about: "About Us",
+  faq: "FAQ",
+  privacy: "Privacy Policy",
+  terms: "Terms & Conditions"
+};
+
+function openInfoPage(pageKey) {
+  if (!infoPageOverlay) return;
+  document.querySelectorAll(".info-subpage").forEach(p => p.classList.remove("active"));
+  const target = document.getElementById("page-" + pageKey);
+  if (target) target.classList.add("active");
+  if (infoPageTopTitle) infoPageTopTitle.textContent = pageTitles[pageKey] || "Info";
+  infoPageOverlay.classList.add("open");
+  if (infoPageBody) infoPageBody.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+}
+
+function closeInfoPage() {
+  if (!infoPageOverlay) return;
+  infoPageOverlay.classList.remove("open");
+  if (!downloadPageOverlay.classList.contains("open") && !readerOverlay.classList.contains("open")) {
+    document.body.style.overflow = "";
+  }
+}
+
+function toggleFaq(btn) {
+  const item = btn.closest(".faq-item");
+  if (!item) return;
+  item.classList.toggle("open");
+}
+
+function sendContactViaWhatsApp() {
+  const name = (document.getElementById("contactName").value || "").trim() || "Reader";
+  const subject = (document.getElementById("contactSubject").value || "").trim() || "General Inquiry";
+  const msg = (document.getElementById("contactMsg").value || "").trim();
+  if (!msg) {
+    showToast("Pehle apna message likhein");
+    return;
+  }
+  const fullText = `Assalam o Alaikum Sana Ur Rahman!\n\n*Name:* ${name}\n*Subject:* ${subject}\n*Message:* ${msg}`;
+  window.open(`https://wa.me/923495310676?text=${encodeURIComponent(fullText)}`, "_blank", "noopener");
+}
+
+function sendContactViaGmail() {
+  const name = (document.getElementById("contactName").value || "").trim() || "Reader";
+  const subject = (document.getElementById("contactSubject").value || "").trim() || "Message from Book Website";
+  const msg = (document.getElementById("contactMsg").value || "").trim();
+  if (!msg) {
+    showToast("Pehle apna message likhein");
+    return;
+  }
+  const email = "sanaurrahman.author@gmail.com";
+  const body = `Name: ${name}\n\n${msg}`;
+  window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
 // ==========================================
@@ -222,7 +292,7 @@ function openDownloadPage() {
 
 function closeDownloadPage() {
   downloadPageOverlay.classList.remove("open");
-  document.body.style.overflow = readerOverlay.classList.contains("open") ? "hidden" : "";
+  document.body.style.overflow = (readerOverlay.classList.contains("open") || infoPageOverlay.classList.contains("open")) ? "hidden" : "";
 }
 
 function handleNextPageDownload() {
@@ -624,7 +694,7 @@ function closeReader() {
   closeVoicePopover();
   resetEndingScene();
   readerOverlay.classList.remove("open");
-  document.body.style.overflow = downloadPageOverlay.classList.contains("open") ? "hidden" : "";
+  document.body.style.overflow = (downloadPageOverlay.classList.contains("open") || infoPageOverlay.classList.contains("open")) ? "hidden" : "";
   clearTimeout(arrowTimer);
   stopBgMusic();
   refreshContinueBanner();

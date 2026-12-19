@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>The Man Looking For Death — Sana Ur Rahman</title>
 
   <!-- SEO, WhatsApp Link Preview & Mobile App Feel -->
@@ -140,17 +140,17 @@
           <div class="cta-row">
             <button class="btn btn-read" onclick="openReaderWithAd()">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-              Read Book
+              <span>Read Book</span>
             </button>
 
             <button class="btn btn-download" onclick="openDownloadPage()">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Download PDF
+              <span>Download PDF</span>
             </button>
 
-            <button class="btn btn-donate-hero" onclick="openDonate()">
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-              Donate
+            <button class="btn btn-support-hero" onclick="openDonate()">
+              <svg class="support-heart-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              <span>Support</span>
             </button>
           </div>
 
@@ -452,11 +452,276 @@
         <a href="javascript:void(0)" onclick="openDonate()">Donate</a>
       </div>
 
+      <!-- 5 Separate Internal Pages Links -->
+      <div class="footer-subpages">
+        <button class="footer-page-chip" onclick="openInfoPage('contact')">Contact Us</button>
+        <button class="footer-page-chip" onclick="openInfoPage('about')">About Us</button>
+        <button class="footer-page-chip" onclick="openInfoPage('faq')">FAQ</button>
+        <button class="footer-page-chip" onclick="openInfoPage('privacy')">Privacy Policy</button>
+        <button class="footer-page-chip" onclick="openInfoPage('terms')">Terms &amp; Conditions</button>
+      </div>
+
       <div class="footer-copy">
         © <span id="year"></span> <strong>Sana Ur Rahman</strong> — All Rights Reserved
       </div>
     </div>
   </footer>
+
+  <!-- ======================================================
+       SEPARATE INTERNAL PAGES OVERLAY (Contact, About, FAQ, Privacy, Terms)
+  ====================================================== -->
+  <div class="info-page-overlay" id="infoPageOverlay">
+    <div class="download-page-topbar">
+      <button class="dl-back-btn" onclick="closeInfoPage()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
+        Back
+      </button>
+      <div class="dl-page-brand" id="infoPageTopTitle">Page</div>
+      <div style="width: 68px;"></div>
+    </div>
+
+    <div class="info-page-body" id="infoPageBody">
+
+      <!-- 1. CONTACT US PAGE -->
+      <div class="info-subpage" id="page-contact">
+        <div class="info-hero-head">
+          <span class="section-pill">Get In Touch</span>
+          <h2>Contact Us</h2>
+          <p>Have a question, feedback, or message about <strong>The Man Looking For Death</strong>? Reach out directly via WhatsApp or Gmail.</p>
+        </div>
+
+        <div class="contact-cards-grid">
+          <div class="info-glass-card contact-card">
+            <div class="c-icon-box c-gmail">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <h3>Gmail</h3>
+            <p class="contact-val" id="authorGmailText">sanaurrahman.author@gmail.com</p>
+            <div class="contact-btn-row">
+              <a href="mailto:sanaurrahman.author@gmail.com?subject=Inquiry%20-%20The%20Man%20Looking%20For%20Death" class="c-action-btn c-btn-gmail">Open Gmail</a>
+              <button class="c-action-btn c-btn-ghost" onclick="copyTextSilent('sanaurrahman.author@gmail.com', 'Gmail Copied!')">Copy</button>
+            </div>
+          </div>
+
+          <div class="info-glass-card contact-card">
+            <div class="c-icon-box c-wa">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.609-.391.813-.391.203 0 .406 0 .578.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.313.328-.141.625.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.734-.859.938-1.156.203-.297.391-.25.656-.156.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.734-.172 1.438z"/></svg>
+            </div>
+            <h3>WhatsApp</h3>
+            <p class="contact-val">+92 349 5310676</p>
+            <div class="contact-btn-row">
+              <a href="https://wa.me/923495310676" target="_blank" rel="noopener noreferrer" class="c-action-btn c-btn-wa">Chat on WhatsApp</a>
+              <button class="c-action-btn c-btn-ghost" onclick="copyTextSilent('03495310676', 'WhatsApp Number Copied!')">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-glass-card">
+          <h3 class="sub-heading">Send a Direct Message</h3>
+          <p class="sub-muted">Write your message below and choose how you want to send it.</p>
+          <div class="review-inputs" style="max-width:100%;">
+            <input type="text" id="contactName" placeholder="Your Full Name" maxlength="50" />
+            <input type="text" id="contactSubject" placeholder="Subject (e.g., Book Feedback / Collaboration)" maxlength="80" />
+            <textarea id="contactMsg" rows="4" placeholder="Write your message here..." maxlength="500"></textarea>
+            <div class="contact-submit-row">
+              <button class="btn-send-wa" onclick="sendContactViaWhatsApp()">Send via WhatsApp</button>
+              <button class="btn-send-gmail" onclick="sendContactViaGmail()">Send via Gmail</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. ABOUT US PAGE -->
+      <div class="info-subpage" id="page-about">
+        <div class="info-hero-head">
+          <span class="section-pill">Our Story &amp; Mission</span>
+          <h2>About Us</h2>
+          <p>A dedicated digital home for honest storytelling, quiet healing, and meaningful literature.</p>
+        </div>
+
+        <div class="info-glass-card info-prose">
+          <h3>Who We Are</h3>
+          <p>
+            Welcome to the official digital platform of <strong>The Man Looking For Death</strong>, written by <strong>Sana Ur Rahman</strong>. This space was created with one clear purpose: to make heartfelt, real, and deeply human writing accessible to every reader without barriers, paywalls, or distractions.
+          </p>
+
+          <h3>The Vision Behind The Book</h3>
+          <p>
+            Sana Ur Rahman — a twenty-year-old Pashtun youth writer and thinker — wrote this book out of lived emotions, sleepless reflections, and silent battles that so many young people experience yet rarely speak aloud. Rather than hiding pain behind perfection, these pages offer honesty, companionship, and a gentle reminder that even in the darkest storm, hope and freedom still exist.
+          </p>
+
+          <h3>A Complete Reading Experience</h3>
+          <p>
+            We believe reading on a phone should feel immersive and peaceful. That is why this platform brings together an HD PDF reader, White / Sepia / Night reading themes, 5 ambient background tracks, Audio Book narration with Male &amp; Female voices, bookmark saving, and an unforgettable ending experience.
+          </p>
+
+          <div class="author-note-box" style="margin-top:16px; margin-bottom:0;">
+            <strong>Our Promise:</strong> Every reader matters. Whether you read one page or stay until the final frame, thank you for walking with this story.
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. FAQ PAGE -->
+      <div class="info-subpage" id="page-faq">
+        <div class="info-hero-head">
+          <span class="section-pill">Help Center</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Everything you need to know about reading, downloading, and using the features on this website.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span>1. Is "The Man Looking For Death" completely free to read and download?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Yes! You can read the complete book online in our HD Reader and download the official PDF file 100% free. Voluntary donations via EasyPaisa are completely optional and help support the author's future books.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span>2. How do I turn on Background Music or Audio Book mode?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Open the book using "Read Book". At the bottom bar, tap the music icon on the left to choose from 5 ambient tracks. On the bottom right, tap the speaker icon to listen to the page aloud, and use the arrow beside it to switch between Male and Female voices.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span>3. How do I change reading themes (White, Sepia, Night Mode)?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Inside the HD Reader, tap the Moon icon in the top toolbar to cycle smoothly between White Mode, warm Sepia Mode, and eye-friendly Night Mode.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span>4. Does the website save my last read page and bookmarks?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Yes. Your reading progress is automatically saved in your browser so you can tap "Resume" anytime on the homepage. You can also tap the Bookmark icon in the reader's top bar to save any favorite page.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span>5. What is the "End" button on the last page?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>When you reach the very last page of the book, a golden "End" button appears. Tapping it folds the page away and reveals a special concluding video experience dedicated to readers.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span>6. How can I contact Sana Ur Rahman or share feedback?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>You can message the author directly on WhatsApp (+92 349 5310676) or via Gmail through the Contact Us page, or submit your review directly from the Reader Reviews section.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. PRIVACY POLICY PAGE -->
+      <div class="info-subpage" id="page-privacy">
+        <div class="info-hero-head">
+          <span class="section-pill">Legal &amp; Trust</span>
+          <h2>Privacy Policy</h2>
+          <p>Effective Date: 2026 — Your privacy and peace of mind matter to us.</p>
+        </div>
+
+        <div class="info-glass-card info-prose">
+          <h3>1. Information We Do Not Collect</h3>
+          <p>
+            We respect your privacy completely. This website does not require registration, accounts, passwords, or personal tracking profiles to read or download <strong>The Man Looking For Death</strong>.
+          </p>
+
+          <h3>2. Local Browser Storage</h3>
+          <p>
+            To enhance your reading experience, the website uses your device's local browser storage (<code>localStorage</code>) solely to remember:
+          </p>
+          <ul>
+            <li>Your last read page and total page progress ("Continue Reading").</li>
+            <li>Your saved bookmark page number.</li>
+            <li>Your "Love Book" interaction counter state on your device.</li>
+          </ul>
+          <p>This data stays strictly on your own device and is never uploaded to any external server.</p>
+
+          <h3>3. External Communication (WhatsApp &amp; Gmail)</h3>
+          <p>
+            When you voluntarily choose to send a review, inquiry, or message via WhatsApp or Gmail, your message is sent directly through your own WhatsApp or email application. We do not sell, rent, or share your contact details with any third parties.
+          </p>
+
+          <h3>4. Voluntary Support / Donations</h3>
+          <p>
+            This website displays official EasyPaisa account details for voluntary reader support. No credit card numbers or banking credentials are entered or stored on this website.
+          </p>
+
+          <h3>5. Policy Updates &amp; Contact</h3>
+          <p>
+            If you have any questions about this Privacy Policy, please reach out via the <strong>Contact Us</strong> page (WhatsApp: <strong>03495310676</strong> or Gmail).
+          </p>
+        </div>
+      </div>
+
+      <!-- 5. TERMS & CONDITIONS PAGE -->
+      <div class="info-subpage" id="page-terms">
+        <div class="info-hero-head">
+          <span class="section-pill">Website Rules</span>
+          <h2>Terms &amp; Conditions</h2>
+          <p>Please read these terms carefully before using this official book website.</p>
+        </div>
+
+        <div class="info-glass-card info-prose">
+          <h3>1. Acceptance of Terms</h3>
+          <p>
+            By accessing, reading, or downloading materials from this website, you agree to comply with these Terms &amp; Conditions.
+          </p>
+
+          <h3>2. Intellectual Property &amp; Copyright</h3>
+          <p>
+            All literary content, text, cover artwork, audio-visual ending media, and brand identity of <strong>"The Man Looking For Death"</strong> are the exclusive intellectual property of <strong>Sana Ur Rahman</strong>. All rights are reserved.
+          </p>
+
+          <h3>3. Permitted Personal Use</h3>
+          <p>
+            You are welcome to:
+          </p>
+          <ul>
+            <li>Read the book online using the built-in HD Reader.</li>
+            <li>Download the PDF edition for your personal, non-commercial reading.</li>
+            <li>Share official quotes or website links with proper credit to Sana Ur Rahman.</li>
+          </ul>
+
+          <h3>4. Prohibited Actions</h3>
+          <p>
+            Without prior written permission from the author, you may not sell, commercially distribute, re-upload under another name, alter, or claim authorship of the book or its media.
+          </p>
+
+          <h3>5. Disclaimer &amp; Voluntary Support</h3>
+          <p>
+            This book is a creative literary work meant to inspire reflection, resilience, and emotional understanding. Any financial support sent via EasyPaisa is purely voluntary and deeply appreciated, with no obligation attached to free reading or PDF access.
+          </p>
+
+          <h3>6. Contact for Permissions</h3>
+          <p>
+            For permissions, collaborations, or inquiries, please contact the author through the <strong>Contact Us</strong> page.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
 
   <!-- ======================================================
        DOWNLOAD NEXT PAGE (BIG GREEN DOWNLOAD + LIGHT PINK DONATE)
